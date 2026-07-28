@@ -1,1 +1,1 @@
-Este es mi primer respositorio 
+Estoy aprendiendo Git
